@@ -1,0 +1,285 @@
+﻿@import "tailwindcss";
+
+:root {
+  --cyan: #00F2FE;
+  --indigo: #6366F1;
+  --indigo-dark: #4F46E5;
+  --obsidian: #0B0F19;
+  --surface: rgba(19, 26, 42, 0.45);
+  --surface-solid: #0F172A;
+  --surface-hover: rgba(30, 41, 59, 0.7);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.16);
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+
+  /* Semantic mappings for legacy classes */
+  --page: #0B0F19;
+  --maroon: rgba(19, 26, 42, 0.5);
+  --maroon-accent: #00F2FE;
+  --maroon-soft: rgba(30, 41, 59, 0.6);
+  --surface-legacy: rgba(19, 26, 42, 0.7);
+}
+
+@layer base {
+  body {
+    background-color: var(--page);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan);
+}
+
+/* Leaflet Integration */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  z-index: 10;
+  font-family: inherit;
+  background-color: #0b0f19 !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #0f172a !important;
+  color: var(--text) !important;
+  border-radius: 1rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.6) !important;
+  padding: 4px !important;
+}
+
+.leaflet-popup-tip {
+  background: #0f172a !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--surface);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 12px 40px 0 rgba(0, 242, 254, 0.05), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+}
+
+.glass-card-cyan {
+  background: rgba(19, 26, 42, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 242, 254, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-cyan:hover {
+  border-color: rgba(0, 242, 254, 0.4);
+  box-shadow: 0 0 20px rgba(0, 242, 254, 0.15);
+}
+
+.glass-card-indigo {
+  background: rgba(19, 26, 42, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-indigo:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+}
+
+/* Keyframe Animations */
+@keyframes pulse-critical {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+    box-shadow: 0 0 12px 4px rgba(239, 68, 68, 0.4);
+  }
+}
+
+.animate-pulse-critical {
+  animation: pulse-critical 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Municipal App Global Overrides */
+.municipal-app {
+  background: var(--page) !important;
+  color: var(--text) !important;
+}
+
+.municipal-app [class*="bg-[#1A0511]"],
+.municipal-app [class*="bg-[#1a0511]"],
+.municipal-app [class*="bg-[#2E0B20]"],
+.municipal-app [class*="bg-[#2e0b20]"],
+.municipal-app [class*="bg-[#3D0C25]"],
+.municipal-app [class*="bg-[#3d0c25]"],
+.municipal-app [class*="bg-[#240819]"],
+.municipal-app [class*="bg-[#0F1115]"],
+.municipal-app [class*="bg-[#0f1115]"],
+.municipal-app [class*="bg-[#151921]"],
+.municipal-app [class*="bg-[#1e2229]"],
+.municipal-app [class*="bg-[#1E2229]"],
+.municipal-app [class*="bg-slate-950"],
+.municipal-app [class*="bg-slate-900"],
+.municipal-app [class*="bg-slate-800"] {
+  background-color: var(--surface-legacy) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.municipal-app [class*="border-[#5C1434]"],
+.municipal-app [class*="border-[#5c1434]"],
+.municipal-app [class*="border-[#2D3139]"],
+.municipal-app [class*="border-[#2d3139]"],
+.municipal-app [class*="border-slate-800"],
+.municipal-app [class*="border-slate-700"] {
+  border-color: var(--border) !important;
+}
+
+.municipal-app [class*="text-pink-300"],
+.municipal-app [class*="text-pink-200"],
+.municipal-app [class*="text-blue-400"],
+.municipal-app [class*="text-blue-500"],
+.municipal-app [class*="text-cyan-400"],
+.municipal-app [class*="text-cyan-500"] {
+  color: var(--cyan) !important;
+}
+
+.municipal-app [class*="text-red-400"],
+.municipal-app [class*="text-red-500"] {
+  color: #EF4444 !important;
+}
+
+.municipal-app [class*="text-slate-400"],
+.municipal-app [class*="text-slate-500"],
+.municipal-app [class*="text-gray-400"],
+.municipal-app [class*="text-pink-200/80"] {
+  color: var(--muted) !important;
+}
+
+.municipal-app [class*="bg-[#A2195B]"],
+.municipal-app [class*="bg-[#a2195b]"],
+.municipal-app [class*="bg-[#8F1D4F]"],
+.municipal-app [class*="bg-[#8f1d4f]"],
+.municipal-app [class*="bg-blue-600"],
+.municipal-app [class*="bg-cyan-600"] {
+  background-color: var(--indigo-dark) !important;
+  color: #ffffff !important;
+}
+
+.municipal-app [class*="bg-[#A2195B]"]:hover,
+.municipal-app [class*="bg-[#8F1D4F]"]:hover,
+.municipal-app [class*="bg-blue-600"]:hover,
+.municipal-app [class*="bg-cyan-600"]:hover {
+  background-color: var(--indigo) !important;
+}
+
+.municipal-app input,
+.municipal-app textarea,
+.municipal-app select {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+.municipal-app input:focus,
+.municipal-app textarea:focus,
+.municipal-app select:focus {
+  border-color: var(--cyan) !important;
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
+}
+
+.municipal-app header {
+  background: rgba(11, 15, 25, 0.75) !important;
+  border-color: var(--border) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.municipal-app footer {
+  background: rgba(11, 15, 25, 0.9) !important;
+  border-top: 1px solid var(--border) !important;
+  color: var(--muted) !important;
+}
+
+/* Gradient Text Utility */
+.gradient-text-cyan-indigo {
+  background: linear-gradient(135deg, var(--cyan) 0%, var(--indigo) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hover Transitions */
+.hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+/* Glass Buttons */
+.btn-glass-cyan {
+  background: rgba(0, 242, 254, 0.08);
+  border: 1px solid rgba(0, 242, 254, 0.2);
+  color: var(--cyan);
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-glass-cyan:hover {
+  background: rgba(0, 242, 254, 0.16);
+  border-color: var(--cyan);
+  box-shadow: 0 0 12px rgba(0, 242, 254, 0.2);
+}
+
+.btn-glass-indigo {
+  background: rgba(99, 102, 241, 0.08);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  color: var(--indigo);
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-glass-indigo:hover {
+  background: rgba(99, 102, 241, 0.16);
+  border-color: var(--indigo);
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.2);
+}
