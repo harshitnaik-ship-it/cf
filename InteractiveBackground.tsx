@@ -35,7 +35,7 @@ export default function InteractiveBackground() {
         vx: (Math.random() - 0.5) * 0.4,
         vy: (Math.random() - 0.5) * 0.4,
         radius: Math.random() * 2 + 1,
-        color: Math.random() > 0.5 ? "rgba(0, 242, 254, 0.4)" : "rgba(99, 102, 241, 0.4)",
+        color: Math.random() > 0.5 ? "rgba(255, 255, 255, 0.05)" : "rgba(255, 255, 255, 0.03)",
       });
     }
 
@@ -61,7 +61,7 @@ export default function InteractiveBackground() {
 
     const drawGrid = () => {
       if (!ctx) return;
-      ctx.strokeStyle = "rgba(255, 255, 255, 0.015)";
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.01)";
       ctx.lineWidth = 1;
       const gridSize = 60;
 
@@ -97,8 +97,8 @@ export default function InteractiveBackground() {
           mouse.y,
           mouse.radius
         );
-        glowGradient.addColorStop(0, "rgba(0, 242, 254, 0.03)");
-        glowGradient.addColorStop(0.5, "rgba(99, 102, 241, 0.015)");
+        glowGradient.addColorStop(0, "rgba(255, 255, 255, 0.01)");
+        glowGradient.addColorStop(0.5, "rgba(255, 255, 255, 0.005)");
         glowGradient.addColorStop(1, "rgba(0, 0, 0, 0)");
         ctx.fillStyle = glowGradient;
         ctx.beginPath();
@@ -151,7 +151,7 @@ export default function InteractiveBackground() {
 
           if (dist < connectionDistance) {
             const alpha = (1 - dist / connectionDistance) * 0.15;
-            ctx.strokeStyle = `rgba(0, 242, 254, ${alpha})`;
+            ctx.strokeStyle = `rgba(255, 255, 255, ${alpha * 0.5})`;
             ctx.beginPath();
             ctx.moveTo(p1.x, p1.y);
             ctx.lineTo(p2.x, p2.y);
@@ -177,7 +177,7 @@ export default function InteractiveBackground() {
     <canvas
       ref={canvasRef}
       className="fixed inset-0 pointer-events-none z-0"
-      style={{ mixBlendMode: "screen" }}
+      style={{ mixBlendMode: "normal" }}
     />
   );
 }

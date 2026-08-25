@@ -1,24 +1,24 @@
 ﻿@import "tailwindcss";
 
 :root {
-  --cyan: #00F2FE;
-  --indigo: #6366F1;
-  --indigo-dark: #4F46E5;
-  --obsidian: #0B0F19;
-  --surface: rgba(19, 26, 42, 0.45);
-  --surface-solid: #0F172A;
-  --surface-hover: rgba(30, 41, 59, 0.7);
-  --border: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(255, 255, 255, 0.16);
-  --text: #F8FAFC;
-  --muted: #94A3B8;
+  --cyan: #a3a3a3;
+  --indigo: #404040;
+  --indigo-dark: #262626;
+  --obsidian: #000000;
+  --surface: rgba(10, 10, 10, 0.92);
+  --surface-solid: #0a0a0a;
+  --surface-hover: rgba(20, 20, 20, 0.96);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-hover: rgba(255, 255, 255, 0.2);
+  --text: #f5f5f5;
+  --muted: #a3a3a3;
 
   /* Semantic mappings for legacy classes */
-  --page: #0B0F19;
-  --maroon: rgba(19, 26, 42, 0.5);
-  --maroon-accent: #00F2FE;
-  --maroon-soft: rgba(30, 41, 59, 0.6);
-  --surface-legacy: rgba(19, 26, 42, 0.7);
+  --page: #000000;
+  --maroon: rgba(10, 10, 10, 0.94);
+  --maroon-accent: #a3a3a3;
+  --maroon-soft: rgba(18, 18, 18, 0.94);
+  --surface-legacy: rgba(10, 10, 10, 0.95);
 }
 
 @layer base {
@@ -62,11 +62,11 @@
   border-radius: inherit;
   z-index: 10;
   font-family: inherit;
-  background-color: #0b0f19 !important;
+  background-color: #000000 !important;
 }
 
 .leaflet-popup-content-wrapper {
-  background: #0f172a !important;
+  background: #0a0a0a !important;
   color: var(--text) !important;
   border-radius: 1rem !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -75,7 +75,7 @@
 }
 
 .leaflet-popup-tip {
-  background: #0f172a !important;
+  background: #0a0a0a !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
 }
 
@@ -228,14 +228,14 @@
 }
 
 .municipal-app header {
-  background: rgba(11, 15, 25, 0.75) !important;
+  background: rgba(0, 0, 0, 0.88) !important;
   border-color: var(--border) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
 
 .municipal-app footer {
-  background: rgba(11, 15, 25, 0.9) !important;
+  background: rgba(0, 0, 0, 0.92) !important;
   border-top: 1px solid var(--border) !important;
   color: var(--muted) !important;
 }
