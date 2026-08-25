@@ -1,4 +1,4 @@
-import type { CivicIssue } from "../src/types.ts";
+import type { CivicIssue } from "./types.ts";
 
 export interface BudgetOptions {
     budgetCap: number;

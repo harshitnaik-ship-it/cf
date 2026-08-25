@@ -7,8 +7,8 @@ import {
   MapPin,
   Layers,
 } from "lucide-react";
-import type { AnalyticsOverview, CivicIssue, Language } from "../types";
-import { api } from "../lib/api";
+import type { AnalyticsOverview, CivicIssue, Language } from "./types";
+import { api } from "./api";
 import InteractiveMap from "./InteractiveMap";
 
 interface AnalyticsDashboardProps {

@@ -1,4 +1,4 @@
-import type { Language } from "../types.ts";
+import type { Language } from "./types.ts";
 
 export const languages: Array<{ code: Language; label: string; nativeLabel: string }> = [
     { code: "en", label: "English", nativeLabel: "English" },

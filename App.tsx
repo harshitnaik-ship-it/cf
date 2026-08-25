@@ -1,19 +1,19 @@
 import { useState, useEffect, useCallback } from "react";
 import type { User, CivicIssue, Language, IssueStatus } from "./types.ts";
-import { localizeDocument, translate } from "./lib/i18n.ts";
-import { loadDemoReports, updateDemoReport } from "./lib/demoStorage.ts";
-import Header from "./components/Header.tsx";
-import CitizenPortal from "./components/CitizenPortal.tsx";
-import IntegrityPortal from "./components/IntegrityPortal.tsx";
-import AuthorityDashboard from "./components/AuthorityDashboard.tsx";
-import FieldOfficerPortal from "./components/FieldOfficerPortal.tsx";
-import AnalyticsDashboard from "./components/AnalyticsDashboard.tsx";
-import IssueDetailModal from "./components/IssueDetailModal.tsx";
-import { VoiceCommandButton } from "./components/VoiceControls.tsx";
-import RoleSelectionScreen from "./components/RoleSelectionScreen.tsx";
-import InteractiveBackground from "./components/InteractiveBackground.tsx";
-import AdminLogin from "./components/AdminLogin.tsx";
-import CommandPalette from "./components/CommandPalette.tsx";
+import { localizeDocument, translate } from "./i18n (1).ts";
+import { loadDemoReports, updateDemoReport } from "./demoStorage.ts";
+import Header from "./Header.tsx";
+import CitizenPortal from "./CitizenPortal.tsx";
+import IntegrityPortal from "./IntegrityPortal.tsx";
+import AuthorityDashboard from "./AuthorityDashboard.tsx";
+import FieldOfficerPortal from "./FieldOfficerPortal.tsx";
+import AnalyticsDashboard from "./AnalyticsDashboard.tsx";
+import IssueDetailModal from "./IssueDetailModal.tsx";
+import { VoiceCommandButton } from "./VoiceControls.tsx";
+import RoleSelectionScreen from "./RoleSelectionScreen.tsx";
+import InteractiveBackground from "./InteractiveBackground.tsx";
+import AdminLogin from "./AdminLogin.tsx";
+import CommandPalette from "./CommandPalette.tsx";
 
 type UserRole = "public" | "user" | "admin";
 
@@ -317,4 +317,4 @@ export default function App() {
       <VoiceCommandButton onCommand={handleVoiceCommand} />
     </div>
   );
-}
+}

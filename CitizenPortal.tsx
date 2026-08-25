@@ -84,13 +84,13 @@ function TiltBentoCard({
 }
 
 
-import { translate } from "../lib/i18n";
+import { translate } from "./i18n (1)";
 import { VoiceField } from "./VoiceControls";
-import type { Language, CivicIssue, AIAnalysisResult, User, Severity } from "../types";
+import type { Language, CivicIssue, AIAnalysisResult, User, Severity } from "./types";
 import InteractiveMap from "./InteractiveMap";
 import confetti from "canvas-confetti";
-import { isImageTooDark } from "../lib/imageValidation";
-import { createDemoReportId, loadDemoReports, saveDemoReport, updateDemoReport } from "../lib/demoStorage";
+import { isImageTooDark } from "./imageValidation";
+import { createDemoReportId, loadDemoReports, saveDemoReport, updateDemoReport } from "./demoStorage";
 
 interface CitizenPortalProps {
   currentUser: User;

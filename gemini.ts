@@ -1,5 +1,5 @@
 import { GoogleGenAI, Type } from "@google/genai";
-import type { AIAnalysisResult, Severity } from "../src/types.ts";
+import type { AIAnalysisResult, Severity } from "./types.ts";
 
 let genAI: GoogleGenAI | null = null;
 let consecutiveFailures = 0;

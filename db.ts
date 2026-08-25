@@ -8,7 +8,7 @@ import type {
   AnalyticsOverview,
   IssueStatus,
   Severity,
-} from "../src/types.ts";
+} from "./types.ts";
 
 export const USERS: User[] = [
   {

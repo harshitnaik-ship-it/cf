@@ -1,6 +1,6 @@
 import { Mic, MicOff, Radio, Volume2 } from "lucide-react";
 import { useState, type ChangeEvent } from "react";
-import { useSpeechRecognition, voiceErrorMessage } from "../lib/voice";
+import { useSpeechRecognition, voiceErrorMessage } from "./voice";
 
 interface VoiceFieldProps {
     value: string;

@@ -13,8 +13,8 @@ import {
   Check,
 } from "lucide-react";
 import confetti from "canvas-confetti";
-import type { CivicIssue, User, Language } from "../types";
-import { api } from "../lib/api";
+import type { CivicIssue, User, Language } from "./types";
+import { api } from "./api";
 
 interface FieldOfficerPortalProps {
   currentUser: User;

@@ -1,6 +1,6 @@
 import { ShieldCheck, LogOut, Search, Compass, ShieldAlert, Sparkles, Terminal } from "lucide-react";
-import type { Language, User as UserType } from "../types.ts";
-import { languages, translate } from "../lib/i18n.ts";
+import type { Language, User as UserType } from "./types.ts";
+import { languages, translate } from "./i18n (1).ts";
 
 interface HeaderProps {
   currentUser: UserType;

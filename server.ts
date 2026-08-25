@@ -9,9 +9,9 @@ import rateLimit from "express-rate-limit";
 import { z } from "zod";
 import path from "path";
 import { createServer as createViteServer } from "vite";
-import { analyzeCivicImage, fallbackCVAnalysis } from "./server/gemini.ts";
-import { ComplaintQueue, type ComplaintQueueJob } from "./server/complaintQueue.ts";
-import { calculateBudgetAllocation, estimateRepairCost } from "./server/budgetOptimizer.ts";
+import { analyzeCivicImage, fallbackCVAnalysis } from "./gemini.ts";
+import { ComplaintQueue, type ComplaintQueueJob } from "./complaintQueue.ts";
+import { calculateBudgetAllocation, estimateRepairCost } from "./budgetOptimizer.ts";
 import {
   db,
   USERS,
@@ -20,8 +20,8 @@ import {
   normalizeComplaintText,
   computePriorityScore,
   createComplaintQueryHash,
-} from "./server/db.ts";
-import type { AIAnalysisResult, CivicIssue, Language, Severity, User } from "./src/types.ts";
+} from "./db.ts";
+import type { AIAnalysisResult, CivicIssue, Language, Severity, User } from "./types.ts";
 
 const AUTH_SECRET = process.env.AUTH_SECRET || "civicai-development-secret-change-me";
 const AUTH_SESSION_TTL_SECONDS = 8 * 60 * 60;

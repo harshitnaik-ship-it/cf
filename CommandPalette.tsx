@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Search, Compass, ShieldAlert, BadgeInfo, FileText, AlertCircle, Languages, Sparkles } from "lucide-react";
-import type { CivicIssue, Language } from "../types";
-import { translate } from "../lib/i18n";
+import type { CivicIssue, Language } from "./types";
+import { translate } from "./i18n (1)";
 
 interface CommandPaletteProps {
   isOpen: boolean;
