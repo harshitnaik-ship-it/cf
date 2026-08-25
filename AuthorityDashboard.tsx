@@ -11,9 +11,9 @@ import {
   X,
   ExternalLink,
 } from "lucide-react";
-import type { CivicIssue, User, Language, IssueStatus } from "../types";
+import type { CivicIssue, User, Language, IssueStatus } from "./types";
 import { VoiceField } from "./VoiceControls";
-import { api } from "../lib/api";
+import { api } from "./api";
 
 interface AuthorityDashboardProps {
   issues: CivicIssue[];

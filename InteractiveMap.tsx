@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import L from "leaflet";
-import type { CivicIssue } from "../types.ts";
+import type { CivicIssue } from "./types.ts";
 
 interface InteractiveMapProps {
   issues: CivicIssue[];

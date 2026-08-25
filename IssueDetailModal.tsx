@@ -15,8 +15,8 @@ import {
   Sparkles,
 } from "lucide-react";
 import confetti from "canvas-confetti";
-import type { CivicIssue, User as UserType, Language } from "../types";
-import { api } from "../lib/api";
+import type { CivicIssue, User as UserType, Language } from "./types";
+import { api } from "./api";
 
 interface IssueDetailModalProps {
   issue: CivicIssue;

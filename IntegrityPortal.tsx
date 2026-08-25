@@ -12,8 +12,8 @@ import {
   Clock,
   CheckCircle2,
 } from "lucide-react";
-import { api } from "../lib/api";
-import type { User, IntegrityReport, IntegrityCategory, Language } from "../types";
+import { api } from "./api";
+import type { User, IntegrityReport, IntegrityCategory, Language } from "./types";
 
 interface IntegrityPortalProps {
   currentUser: User;

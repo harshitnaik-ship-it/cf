@@ -1,6 +1,6 @@
 import { ArrowRight, Check, MapPin, ShieldCheck, Sparkles } from "lucide-react";
-import type { Language } from "../types.ts";
-import { languages } from "../lib/i18n.ts";
+import type { Language } from "./types.ts";
+import { languages } from "./i18n (1).ts";
 
 interface OnboardingScreenProps {
     language: Language;

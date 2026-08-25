@@ -5,7 +5,7 @@ import type {
   User,
   DepartmentStats,
   AIAnalysisResult,
-} from "../types.ts";
+} from "./types.ts";
 
 /**
  * Custom error class for API response errors

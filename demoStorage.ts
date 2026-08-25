@@ -1,4 +1,4 @@
-import type { CivicIssue } from "../types";
+import type { CivicIssue } from "./types";
 
 const REPORTS_KEY = "civicai-demo-reports";
 
