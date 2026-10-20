@@ -10,6 +10,7 @@ import { z } from "zod";
 import path from "path";
 import { createServer as createViteServer } from "vite";
 import { analyzeCivicImage, fallbackCVAnalysis } from "./server/gemini.ts";
+import { validateUploadedImage } from "./server/imageValidation.ts";
 import { ComplaintQueue, type ComplaintQueueJob } from "./server/complaintQueue.ts";
 import { calculateBudgetAllocation, estimateRepairCost } from "./server/budgetOptimizer.ts";
 import {
@@ -430,6 +431,19 @@ async function startServer() {
       const { imageBase64, mimeType, description } = req.body;
       if (!imageBase64) {
         return res.status(400).json({ error: "Missing imageBase64 payload" });
+      }
+
+      const cleanBase64 = typeof imageBase64 === "string" && imageBase64.includes(",")
+        ? imageBase64.split(",")[1]
+        : imageBase64;
+      const imageBuffer = Buffer.from(cleanBase64 || "", "base64");
+      const validation = await validateUploadedImage(imageBuffer);
+      if (!validation.valid) {
+        return res.status(422).json({
+          success: false,
+          type: "INVALID_IMAGE",
+          message: validation.reason || "Invalid image.",
+        });
       }
 
       const analysis = await analyzeCivicImage(imageBase64, mimeType || "image/jpeg", description);

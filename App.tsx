@@ -217,7 +217,7 @@ export default function App() {
   }
 
   return (
-    <div key={language} className="municipal-app min-h-screen bg-[#0B0F19] text-[#F8FAFC] flex flex-col selection:bg-[#00F2FE]/30 selection:text-white relative">
+    <div key={language} className="municipal-app min-h-screen bg-black text-[#F5F5F5] flex flex-col selection:bg-white/20 selection:text-white relative">
       <InteractiveBackground />
 
       {/* Global Application Header */}

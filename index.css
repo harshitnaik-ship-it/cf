@@ -1,24 +1,24 @@
 ﻿@import "tailwindcss";
 
 :root {
-  --cyan: #00F2FE;
-  --indigo: #6366F1;
-  --indigo-dark: #4F46E5;
-  --obsidian: #0B0F19;
-  --surface: rgba(19, 26, 42, 0.45);
-  --surface-solid: #0F172A;
-  --surface-hover: rgba(30, 41, 59, 0.7);
-  --border: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(255, 255, 255, 0.16);
-  --text: #F8FAFC;
-  --muted: #94A3B8;
+  --cyan: #22d3ee;
+  --indigo: #6366f1;
+  --indigo-dark: #3730a3;
+  --obsidian: #020617;
+  --surface: rgba(15, 23, 42, 0.82);
+  --surface-solid: #0f172a;
+  --surface-hover: rgba(30, 41, 59, 0.9);
+  --border: rgba(148, 163, 184, 0.25);
+  --border-hover: rgba(56, 189, 248, 0.45);
+  --text: #e2e8f0;
+  --muted: #94a3b8;
 
   /* Semantic mappings for legacy classes */
-  --page: #0B0F19;
-  --maroon: rgba(19, 26, 42, 0.5);
-  --maroon-accent: #00F2FE;
-  --maroon-soft: rgba(30, 41, 59, 0.6);
-  --surface-legacy: rgba(19, 26, 42, 0.7);
+  --page: #020617;
+  --maroon: rgba(2, 6, 23, 0.95);
+  --maroon-accent: #22d3ee;
+  --maroon-soft: rgba(15, 23, 42, 0.9);
+  --surface-legacy: rgba(15, 23, 42, 0.86);
 }
 
 @layer base {
@@ -47,7 +47,7 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(99, 102, 241, 0.3);
+  background: rgba(34, 211, 238, 0.35);
   border-radius: 9999px;
 }
 
@@ -62,7 +62,7 @@
   border-radius: inherit;
   z-index: 10;
   font-family: inherit;
-  background-color: #0b0f19 !important;
+  background-color: #020617 !important;
 }
 
 .leaflet-popup-content-wrapper {
@@ -224,18 +224,18 @@
 .municipal-app select:focus {
   border-color: var(--cyan) !important;
   outline: none;
-  box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.3);
 }
 
 .municipal-app header {
-  background: rgba(11, 15, 25, 0.75) !important;
+  background: rgba(2, 6, 23, 0.9) !important;
   border-color: var(--border) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
 
 .municipal-app footer {
-  background: rgba(11, 15, 25, 0.9) !important;
+  background: rgba(2, 6, 23, 0.95) !important;
   border-top: 1px solid var(--border) !important;
   color: var(--muted) !important;
 }
